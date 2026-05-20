@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マクドナルドカップ神奈川県大会 開会式のお知らせ</title>
+  <style>
+    body {
+      font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      line-height: 1.8;
+      color: #2b3a2e;
+      background: #eef4ed;
+      margin: 0;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 22px 60px;
+    }
+    .header {
+      background: #1f6b3a;
+      color: #fff;
+      padding: 28px 22px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 21px;
+      margin: 0 0 6px;
+    }
+    .header p {
+      margin: 0;
+      font-size: 14px;
+      color: #cfe6d6;
+    }
+    h2 {
+      font-size: 17px;
+      color: #1f6b3a;
+      border-bottom: 2px solid #b9d4bf;
+      padding-bottom: 6px;
+      margin-top: 40px;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .info-table th, .info-table td {
+      border: 1px solid #cdded0;
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 15px;
+    }
+    .info-table th {
+      background: #e0ecdf;
+      width: 32%;
+      white-space: nowrap;
+    }
+    ul.checklist {
+      list-style: none;
+      padding: 0;
+    }
+    ul.checklist li {
+      background: #fff;
+      border: 1px solid #cdded0;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    ul.checklist li.done {
+      color: #9aa89d;
+      text-decoration: line-through;
+      background: #f3f6f3;
+    }
+    .note {
+      background: #fff7e6;
+      border-left: 4px solid #e6a700;
+      padding: 12px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 13px;
+      color: #7d8c81;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>高円宮賜杯 第46回全日本学童軟式野球大会<br>マクドナルド・トーナメント 神奈川県大会</h1>
+      <p>開会式のお知らせ</p>
+    </div>
+
+    <!-- 開会式の基本情報。〇〇の部分を役員さんからの正式連絡で埋めてください -->
+    <h2>開会式 概要</h2>
+    <table class="info-table">
+      <tr><th>日程</th><td>2026年〇月〇日（〇）</td></tr>
+      <tr><th>集合時刻</th><td>〇時〇分</td></tr>
+      <tr><th>開始時刻</th><td>〇時〇分</td></tr>
+      <tr><th>会場</th><td>等々力球場</td></tr>
+      <tr><th>集合場所</th><td>〇〇〇〇〇〇〇〇</td></tr>
+      <tr><th>雨天時</th><td>〇〇〇〇〇〇〇〇</td></tr>
+    </table>
+
+    <!-- 持ち物チェックリスト。クリックすると線が引かれます -->
+    <h2>持ち物チェックリスト</h2>
+    <ul class="checklist">
+      <li onclick="this.classList.toggle('done')">ユニフォーム上下</li>
+      <li onclick="this.classList.toggle('done')">帽子</li>
+      <li onclick="this.classList.toggle('done')">グローブ</li>
+      <li onclick="this.classList.toggle('done')">スパイク・運動靴</li>
+      <li onclick="this.classList.toggle('done')">水筒（多めに）</li>
+      <li onclick="this.classList.toggle('done')">タオル</li>
+      <li onclick="this.classList.toggle('done')">日焼け止め・帽子（保護者）</li>
+      <li onclick="this.classList.toggle('done')">雨具・折りたたみ傘</li>
+      <li onclick="this.classList.toggle('done')">健康保険証のコピー</li>
+    </ul>
+
+    <h2>保護者の方へ</h2>
+    <div class="note">
+      〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇
+    </div>
+
+    <h2>連絡先</h2>
+    <table class="info-table">
+      <tr><th>担当</th><td>〇〇〇〇</td></tr>
+      <tr><th>連絡方法</th><td>〇〇〇〇〇〇〇〇</td></tr>
+    </table>
+
+    <footer>
+      ※日程・内容は変更になる場合があります。最新情報はチームからの連絡をご確認ください。
+    </footer>
+
+  </div>
+</body>
+</html>
